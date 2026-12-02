@@ -124,3 +124,7 @@ vim.keymap.set("n", "gh", vim.lsp.buf.hover, { desc = "Show definition preview h
 -- Normal mode indenting (vscode: indentLines / outdentLines)
 vim.keymap.set("n", "<Tab>", ">>", { desc = "Indent line" })
 vim.keymap.set("n", "<S-Tab>", "<<", { desc = "Outdent line" })
+
+
+--change the word in the whole project
+vim.keymap.set("n", "<leader>vrn", function() vim.lsp.buf.rename() end)
