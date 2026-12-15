@@ -1,25 +1,7 @@
+-- indent-blankline.nvim cannot animate the scope bar (it has no animation
+-- option), so it is replaced by snacks.nvim's indent module in
+-- animated-indent-scope.lua, which draws both the indent guides and the
+-- animated current-scope bar.
 return {
-  'lukas-reineke/indent-blankline.nvim',
-  main = 'ibl',
-  opts = {
-      indent = {
-          char = "│",
-      },
-    scope = {
-      show_start = false,
-      show_end = false,
-      show_exact_scope = false,
-    },
-    exclude = {
-      filetypes = {
-        'help',
-        'startify',
-        'dashboard',
-        'packer',
-        'neogitstatus',
-        'NvimTree',
-        'Trouble',
-      },
-    },
-  },
+  { "lukas-reineke/indent-blankline.nvim", enabled = false },
 }
