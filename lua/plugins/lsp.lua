@@ -193,7 +193,6 @@ return {
 			--   },
 			-- },
 			clangd = {},
-			gopls = {},
 			vtsls = {},
 			ruff = {},
 			jsonls = {},
